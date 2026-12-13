@@ -1,0 +1,52 @@
+import math
+import pytest
+from pulsekit import stats
+
+
+def test_mean(): assert stats.mean([1, 2, 3]) == 2
+
+def test_mean_generator(): assert stats.mean(x for x in [2, 4]) == 3
+
+def test_mean_empty():
+    with pytest.raises(ValueError): stats.mean([])
+
+def test_median_odd(): assert stats.median([9, 1, 3]) == 3
+
+def test_median_even(): assert stats.median([1, 4, 2, 3]) == 2.5
+
+def test_stdev_sample(): assert stats.stdev([1, 2, 3]) == 1
+
+def test_stdev_single(): assert stats.stdev([5]) == 0
+
+def test_ewma(): assert stats.ewma([0, 10], .5) == 5
+
+def test_ewma_alpha_one(): assert stats.ewma([1, 7], 1) == 7
+
+def test_ewma_empty():
+    with pytest.raises(ValueError): stats.ewma([], .5)
+
+def test_ewma_alpha_zero():
+    with pytest.raises(ValueError): stats.ewma([1], 0)
+
+def test_percentile_midpoint(): assert stats.percentile([0, 10], 25) == 2.5
+
+def test_percentile_endpoints(): assert (stats.percentile([4, 8], 0), stats.percentile([4, 8], 100)) == (4, 8)
+
+def test_percentile_invalid():
+    with pytest.raises(ValueError): stats.percentile([1], 101)
+
+def test_z_score(): assert stats.z_score(3, [1, 2, 3]) == 1
+
+def test_z_score_zero_spread(): assert stats.z_score(9, [2, 2]) == 0
+
+def test_growth_positive(): assert stats.growth_rate(4, 6) == .5
+
+def test_growth_zero_baseline():
+    with pytest.raises(ValueError): stats.growth_rate(0, 2)
+
+def test_engagement(): assert stats.engagement_rate(2, 3, 5, 100) == .1
+
+def test_engagement_zero_impressions(): assert stats.engagement_rate(2, 3, 5, 0) == 0
+
+def test_engagement_negative_impressions():
+    with pytest.raises(ValueError): stats.engagement_rate(0, 0, 0, -1)

@@ -1,0 +1,75 @@
+"""Basic descriptive and engagement statistics."""
+from math import sqrt
+from typing import Iterable, List
+
+
+def _values(values: Iterable[float]) -> List[float]:
+    result = [float(value) for value in values]
+    if not result:
+        raise ValueError("values must not be empty")
+    return result
+
+
+def mean(values: Iterable[float]) -> float:
+    """Return the arithmetic mean of values."""
+    data = _values(values)
+    return sum(data) / len(data)
+
+
+def median(values: Iterable[float]) -> float:
+    """Return the middle value (or mean of the two middle values)."""
+    data = sorted(_values(values))
+    middle = len(data) // 2
+    return data[middle] if len(data) % 2 else (data[middle - 1] + data[middle]) / 2
+
+
+def stdev(values: Iterable[float]) -> float:
+    """Return sample standard deviation; a singleton has zero spread."""
+    data = _values(values)
+    if len(data) < 2:
+        return 0.0
+    average = sum(data) / len(data)
+    return sqrt(sum((item - average) ** 2 for item in data) / (len(data) - 1))
+
+
+def ewma(values: Iterable[float], alpha: float) -> float:
+    """Return the final exponentially weighted moving average."""
+    data = _values(values)
+    if not 0 < alpha <= 1:
+        raise ValueError("alpha must be in (0, 1]")
+    result = data[0]
+    for item in data[1:]:
+        result = alpha * item + (1 - alpha) * result
+    return result
+
+
+def percentile(values: Iterable[float], percentile: float) -> float:
+    """Return a linearly interpolated percentile in [0, 100]."""
+    data = sorted(_values(values))
+    if not 0 <= percentile <= 100:
+        raise ValueError("percentile must be in [0, 100]")
+    position = (len(data) - 1) * percentile / 100
+    lower = int(position)
+    upper = min(lower + 1, len(data) - 1)
+    return data[lower] + (data[upper] - data[lower]) * (position - lower)
+
+
+def z_score(value: float, values: Iterable[float]) -> float:
+    """Return a sample z-score, or zero when spread is zero."""
+    data = _values(values)
+    spread = stdev(data)
+    return 0.0 if spread == 0 else (float(value) - mean(data)) / spread
+
+
+def growth_rate(previous: float, current: float) -> float:
+    """Return relative growth (current - previous) / previous."""
+    if previous == 0:
+        raise ValueError("previous must be non-zero")
+    return (float(current) - float(previous)) / float(previous)
+
+
+def engagement_rate(likes: float, comments: float, shares: float, impressions: float) -> float:
+    """Return interactions per impression, or zero for no impressions."""
+    if impressions < 0:
+        raise ValueError("impressions must be non-negative")
+    return 0.0 if impressions == 0 else (likes + comments + shares) / impressions
