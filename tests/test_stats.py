@@ -109,3 +109,19 @@ def test_geometric_mean_invalid():
         geometric_mean([])
     with pytest.raises(ValueError):
         geometric_mean([1, -1])
+
+
+def test_variance_sample_and_population():
+    from pulsekit.stats import variance
+    assert variance([1, 2, 3]) == 1
+    assert variance([1, 2, 3], sample=False) == 2 / 3
+
+
+def test_variance_minimum_values():
+    import pytest
+    from pulsekit.stats import variance
+    with pytest.raises(ValueError):
+        variance([1])
+    assert variance([1], sample=False) == 0
+    with pytest.raises(ValueError):
+        variance([], sample=False)

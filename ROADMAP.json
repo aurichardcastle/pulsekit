@@ -58,7 +58,7 @@
         "tests/test_stats.py"
       ],
       "hint": "def variance(values: Iterable[float], sample: bool = True) -> float",
-      "status": "todo",
+      "status": "done",
       "attempts": 0
     },
     {
