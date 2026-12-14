@@ -94,3 +94,18 @@ def test_harmonic_mean_invalid():
         harmonic_mean([])
     with pytest.raises(ValueError):
         harmonic_mean([1, 0])
+
+
+def test_geometric_mean():
+    from pulsekit.stats import geometric_mean
+    assert geometric_mean([1, 4, 16]) == 4
+    assert geometric_mean([0, 4]) == 0
+
+
+def test_geometric_mean_invalid():
+    import pytest
+    from pulsekit.stats import geometric_mean
+    with pytest.raises(ValueError):
+        geometric_mean([])
+    with pytest.raises(ValueError):
+        geometric_mean([1, -1])

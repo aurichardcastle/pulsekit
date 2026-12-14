@@ -46,7 +46,7 @@
         "tests/test_stats.py"
       ],
       "hint": "def geometric_mean(values: Iterable[float]) -> float",
-      "status": "todo",
+      "status": "done",
       "attempts": 0
     },
     {
