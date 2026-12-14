@@ -64,3 +64,19 @@ def test_trimmed_mean_invalid():
         trimmed_mean([], 0.1)
     with pytest.raises(ValueError):
         trimmed_mean([1, 2], 0.5)
+
+
+def test_weighted_mean():
+    from pulsekit.stats import weighted_mean
+    assert weighted_mean([1, 3], [1, 3]) == 2.5
+
+
+def test_weighted_mean_invalid():
+    import pytest
+    from pulsekit.stats import weighted_mean
+    with pytest.raises(ValueError):
+        weighted_mean([1], [])
+    with pytest.raises(ValueError):
+        weighted_mean([1, 2], [1])
+    with pytest.raises(ValueError):
+        weighted_mean([1], [0])

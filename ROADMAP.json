@@ -22,7 +22,7 @@
         "tests/test_stats.py"
       ],
       "hint": "def weighted_mean(values: Iterable[float], weights: Iterable[float]) -> float",
-      "status": "todo",
+      "status": "done",
       "attempts": 0
     },
     {
