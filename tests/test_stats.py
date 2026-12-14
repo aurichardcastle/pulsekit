@@ -125,3 +125,18 @@ def test_variance_minimum_values():
     assert variance([1], sample=False) == 0
     with pytest.raises(ValueError):
         variance([], sample=False)
+
+
+from pulsekit.stats import rolling_mean
+
+
+def test_rolling_mean():
+    assert rolling_mean([1, 2, 3, 4], 2) == [1.5, 2.5, 3.5]
+
+
+def test_rolling_mean_invalid_window():
+    import pytest
+    with pytest.raises(ValueError):
+        rolling_mean([1, 2], 0)
+    with pytest.raises(ValueError):
+        rolling_mean([1], 2)

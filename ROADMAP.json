@@ -70,7 +70,7 @@
         "tests/test_stats.py"
       ],
       "hint": "def rolling_mean(values: Iterable[float], window: int) -> List[float]",
-      "status": "todo",
+      "status": "done",
       "attempts": 0
     },
     {
