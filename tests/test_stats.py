@@ -185,3 +185,16 @@ def test_cumulative_mean():
 def test_cumulative_mean_empty():
     from pulsekit.stats import cumulative_mean
     assert cumulative_mean([]) == []
+
+
+def test_percentile_rank():
+    from pulsekit.stats import percentile_rank
+    assert percentile_rank([1, 2, 2, 4], 2) == 75.0
+    assert percentile_rank([1, 2, 2, 4], 0) == 0.0
+    assert percentile_rank([1, 2, 2, 4], 5) == 100.0
+
+
+def test_percentile_rank_empty():
+    from pulsekit.stats import percentile_rank
+    with pytest.raises(ValueError):
+        percentile_rank([], 1)
