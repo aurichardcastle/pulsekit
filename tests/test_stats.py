@@ -225,3 +225,22 @@ def test_covariance_invalid_inputs():
         covariance([1], [1])
     with pytest.raises(ValueError):
         covariance([1, 2], [1])
+
+
+def test_pearson_correlation():
+    from pulsekit.stats import pearson_correlation
+
+    assert pearson_correlation([1, 2, 3], [2, 4, 6]) == 1
+    assert pearson_correlation([1, 2, 3], [6, 4, 2]) == -1
+
+
+def test_pearson_correlation_invalid_inputs():
+    import pytest
+    from pulsekit.stats import pearson_correlation
+
+    with pytest.raises(ValueError):
+        pearson_correlation([1], [1])
+    with pytest.raises(ValueError):
+        pearson_correlation([1, 2], [1])
+    with pytest.raises(ValueError):
+        pearson_correlation([1, 1], [2, 3])
