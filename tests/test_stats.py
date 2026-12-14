@@ -80,3 +80,17 @@ def test_weighted_mean_invalid():
         weighted_mean([1, 2], [1])
     with pytest.raises(ValueError):
         weighted_mean([1], [0])
+
+
+def test_harmonic_mean():
+    from pulsekit.stats import harmonic_mean
+    assert harmonic_mean([1, 2, 4]) == 12 / 7
+
+
+def test_harmonic_mean_invalid():
+    import pytest
+    from pulsekit.stats import harmonic_mean
+    with pytest.raises(ValueError):
+        harmonic_mean([])
+    with pytest.raises(ValueError):
+        harmonic_mean([1, 0])

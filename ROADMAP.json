@@ -34,7 +34,7 @@
         "tests/test_stats.py"
       ],
       "hint": "def harmonic_mean(values: Iterable[float]) -> float",
-      "status": "todo",
+      "status": "done",
       "attempts": 0
     },
     {
