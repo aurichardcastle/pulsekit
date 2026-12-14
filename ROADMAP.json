@@ -176,7 +176,7 @@
       ],
       "hint": "def pearson_correlation(left: Iterable[float], right: Iterable[float]) -> float",
       "id": "T015",
-      "status": "todo",
+      "status": "done",
       "title": "Add pearson correlation",
       "type": "feat"
     },
