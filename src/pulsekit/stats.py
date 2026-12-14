@@ -178,3 +178,13 @@ def cumulative_sum(values: Iterable[float]) -> List[float]:
         total += value
         result.append(total)
     return result
+
+
+def cumulative_mean(values: Iterable[float]) -> List[float]:
+    """Return the running mean of each nonempty prefix."""
+    total = 0.0
+    result = []
+    for count, value in enumerate(values, 1):
+        total += value
+        result.append(total / count)
+    return result
