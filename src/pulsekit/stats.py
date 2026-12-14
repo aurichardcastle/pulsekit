@@ -73,3 +73,15 @@ def engagement_rate(likes: float, comments: float, shares: float, impressions: f
     if impressions < 0:
         raise ValueError("impressions must be non-negative")
     return 0.0 if impressions == 0 else (likes + comments + shares) / impressions
+
+
+def trimmed_mean(values: Iterable[float], proportion: float) -> float:
+    """Return the mean after removing equal tails from sorted values."""
+    data = sorted(_values(values))
+    if not data:
+        raise ValueError("trimmed_mean requires at least one value")
+    if not 0 <= proportion < 0.5:
+        raise ValueError("proportion must be in [0, 0.5)")
+    count = int(len(data) * proportion)
+    retained = data[count:len(data) - count] if count else data
+    return sum(retained) / len(retained)
