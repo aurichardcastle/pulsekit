@@ -25,3 +25,12 @@ def parse_rate_limit(headers: Mapping[str, str]) -> Tuple[Optional[int], Optiona
         except (TypeError, ValueError):
             return None
     return integer("x-rate-limit-remaining"), integer("x-rate-limit-reset")
+
+
+def full_jitter(attempt: int, base: float = 1.0, maximum: float = 60.0, rng=None) -> float:
+    """Return a uniformly randomized delay from zero to the capped backoff."""
+    if attempt < 0 or base < 0 or maximum < 0:
+        raise ValueError("attempt, base, and maximum must be non-negative")
+    generator = rng if rng is not None else random
+    cap = min(maximum, base * (2 ** attempt))
+    return generator.uniform(0.0, cap)
