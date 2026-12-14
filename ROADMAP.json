@@ -224,7 +224,7 @@
       ],
       "hint": "def full_jitter(attempt: int, base: float = 1.0, maximum: float = 60.0, rng=None) -> float",
       "id": "T019",
-      "status": "todo",
+      "status": "done",
       "title": "Add full jitter",
       "type": "feat"
     },
