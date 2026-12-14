@@ -92,7 +92,7 @@
       ],
       "hint": "def rolling_stdev(values: Iterable[float], window: int) -> List[float]",
       "id": "T008",
-      "status": "todo",
+      "status": "done",
       "title": "Add rolling stdev",
       "type": "feat"
     },

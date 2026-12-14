@@ -154,3 +154,14 @@ def test_rolling_median_invalid_window():
     import pytest
     with pytest.raises(ValueError):
         rolling_median([1, 2], 0)
+
+
+def test_rolling_stdev():
+    from pulsekit.stats import rolling_stdev
+    assert rolling_stdev([1, 2, 3, 4], 2) == [pytest.approx(2 ** 0.5 / 2), pytest.approx(2 ** 0.5 / 2), pytest.approx(2 ** 0.5 / 2)]
+
+
+def test_rolling_stdev_invalid_window():
+    from pulsekit.stats import rolling_stdev
+    with pytest.raises(ValueError):
+        rolling_stdev([1, 2], 0)
