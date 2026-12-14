@@ -98,3 +98,13 @@ def weighted_mean(values: Iterable[float], weights: Iterable[float]) -> float:
     if total == 0:
         raise ValueError("weights must have a nonzero sum")
     return sum(value * weight for value, weight in zip(data, factors)) / total
+
+
+def harmonic_mean(values: Iterable[float]) -> float:
+    """Return the harmonic mean of positive values."""
+    data = _values(values)
+    if not data:
+        raise ValueError("harmonic_mean requires at least one value")
+    if any(value <= 0 for value in data):
+        raise ValueError("harmonic_mean requires positive values")
+    return len(data) / sum(1 / value for value in data)
