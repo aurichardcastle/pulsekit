@@ -198,3 +198,14 @@ def test_percentile_rank_empty():
     from pulsekit.stats import percentile_rank
     with pytest.raises(ValueError):
         percentile_rank([], 1)
+
+
+def test_iqr():
+    from pulsekit.stats import iqr
+    assert iqr([1, 2, 3, 4]) == 1.5
+
+
+def test_iqr_empty():
+    from pulsekit.stats import iqr
+    with pytest.raises(ValueError):
+        iqr([])

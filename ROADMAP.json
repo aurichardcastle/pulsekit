@@ -140,7 +140,7 @@
       ],
       "hint": "def iqr(values: Iterable[float]) -> float",
       "id": "T012",
-      "status": "todo",
+      "status": "done",
       "title": "Add iqr",
       "type": "feat"
     },
