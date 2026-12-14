@@ -168,3 +168,13 @@ def rolling_stdev(values: Iterable[float], window: int) -> List[float]:
     if window <= 0 or window > len(data):
         raise ValueError("window must be positive and no larger than the number of values")
     return [stdev(data[i:i + window]) for i in range(len(data) - window + 1)]
+
+
+def cumulative_sum(values: Iterable[float]) -> List[float]:
+    """Return the running totals of values."""
+    total = 0.0
+    result = []
+    for value in values:
+        total += value
+        result.append(total)
+    return result
