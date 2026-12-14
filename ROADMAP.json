@@ -164,7 +164,7 @@
       ],
       "hint": "def covariance(left: Iterable[float], right: Iterable[float]) -> float",
       "id": "T014",
-      "status": "todo",
+      "status": "done",
       "title": "Add covariance",
       "type": "feat"
     },

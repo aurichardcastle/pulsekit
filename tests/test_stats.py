@@ -209,3 +209,19 @@ def test_iqr_empty():
     from pulsekit.stats import iqr
     with pytest.raises(ValueError):
         iqr([])
+
+
+def test_covariance():
+    from pulsekit.stats import covariance
+
+    assert covariance([1, 2, 3], [2, 4, 6]) == 2
+
+
+def test_covariance_invalid_inputs():
+    import pytest
+    from pulsekit.stats import covariance
+
+    with pytest.raises(ValueError):
+        covariance([1], [1])
+    with pytest.raises(ValueError):
+        covariance([1, 2], [1])
