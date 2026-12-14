@@ -196,3 +196,11 @@ def percentile_rank(values: Iterable[float], value: float) -> float:
     if not data:
         raise ValueError("percentile rank requires at least one value")
     return 100.0 * sum(item <= value for item in data) / len(data)
+
+
+def iqr(values: Iterable[float]) -> float:
+    """Return the interquartile range of values."""
+    data = _values(values)
+    if not data:
+        raise ValueError("interquartile range requires at least one value")
+    return percentile(data, 75) - percentile(data, 25)
