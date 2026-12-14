@@ -108,3 +108,17 @@ def harmonic_mean(values: Iterable[float]) -> float:
     if any(value <= 0 for value in data):
         raise ValueError("harmonic_mean requires positive values")
     return len(data) / sum(1 / value for value in data)
+
+
+def geometric_mean(values: Iterable[float]) -> float:
+    """Return the geometric mean of nonnegative values."""
+    from math import exp, log
+
+    data = _values(values)
+    if not data:
+        raise ValueError("geometric_mean requires at least one value")
+    if any(value < 0 for value in data):
+        raise ValueError("geometric_mean requires nonnegative values")
+    if any(value == 0 for value in data):
+        return 0.0
+    return exp(sum(log(value) for value in data) / len(data))
