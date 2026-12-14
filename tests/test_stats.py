@@ -50,3 +50,17 @@ def test_engagement_zero_impressions(): assert stats.engagement_rate(2, 3, 5, 0)
 
 def test_engagement_negative_impressions():
     with pytest.raises(ValueError): stats.engagement_rate(0, 0, 0, -1)
+
+
+def test_trimmed_mean():
+    from pulsekit.stats import trimmed_mean
+    assert trimmed_mean([1, 2, 3, 100], 0.25) == 2.5
+
+
+def test_trimmed_mean_invalid():
+    import pytest
+    from pulsekit.stats import trimmed_mean
+    with pytest.raises(ValueError):
+        trimmed_mean([], 0.1)
+    with pytest.raises(ValueError):
+        trimmed_mean([1, 2], 0.5)

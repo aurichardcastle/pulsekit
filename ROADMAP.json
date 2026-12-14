@@ -10,7 +10,7 @@
         "tests/test_stats.py"
       ],
       "hint": "def trimmed_mean(values: Iterable[float], proportion: float) -> float",
-      "status": "todo",
+      "status": "done",
       "attempts": 0
     },
     {
