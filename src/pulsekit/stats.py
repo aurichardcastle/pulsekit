@@ -204,3 +204,12 @@ def iqr(values: Iterable[float]) -> float:
     if not data:
         raise ValueError("interquartile range requires at least one value")
     return percentile(data, 75) - percentile(data, 25)
+
+
+def covariance(left: Iterable[float], right: Iterable[float]) -> float:
+    """Return the sample covariance of paired values."""
+    x, y = _values(left), _values(right)
+    if len(x) != len(y) or len(x) < 2:
+        raise ValueError("covariance requires equal-length inputs with at least two values")
+    x_mean, y_mean = mean(x), mean(y)
+    return sum((a - x_mean) * (b - y_mean) for a, b in zip(x, y)) / (len(x) - 1)

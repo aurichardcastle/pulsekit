@@ -145,7 +145,7 @@
       "type": "feat"
     },
     {
-      "attempts": 0,
+      "attempts": 1,
       "files": [
         "src/pulsekit/stats.py",
         "tests/test_stats.py"
@@ -164,7 +164,7 @@
       ],
       "hint": "def covariance(left: Iterable[float], right: Iterable[float]) -> float",
       "id": "T014",
-      "status": "todo",
+      "status": "done",
       "title": "Add covariance",
       "type": "feat"
     },
