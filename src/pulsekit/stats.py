@@ -213,3 +213,14 @@ def covariance(left: Iterable[float], right: Iterable[float]) -> float:
         raise ValueError("covariance requires equal-length inputs with at least two values")
     x_mean, y_mean = mean(x), mean(y)
     return sum((a - x_mean) * (b - y_mean) for a, b in zip(x, y)) / (len(x) - 1)
+
+
+def pearson_correlation(left: Iterable[float], right: Iterable[float]) -> float:
+    """Return the Pearson correlation coefficient for paired values."""
+    x, y = _values(left), _values(right)
+    if len(x) != len(y) or len(x) < 2:
+        raise ValueError("correlation requires equal-length inputs with at least two values")
+    sx, sy = stdev(x), stdev(y)
+    if sx == 0 or sy == 0:
+        raise ValueError("correlation is undefined for zero-variance inputs")
+    return covariance(x, y) / (sx * sy)
