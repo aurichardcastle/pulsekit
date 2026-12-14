@@ -122,3 +122,13 @@ def geometric_mean(values: Iterable[float]) -> float:
     if any(value == 0 for value in data):
         return 0.0
     return exp(sum(log(value) for value in data) / len(data))
+
+
+def variance(values: Iterable[float], sample: bool = True) -> float:
+    """Return sample variance by default, or population variance."""
+    data = _values(values)
+    minimum = 2 if sample else 1
+    if len(data) < minimum:
+        raise ValueError("insufficient values for requested variance")
+    center = sum(data) / len(data)
+    return sum((value - center) ** 2 for value in data) / (len(data) - 1 if sample else len(data))
