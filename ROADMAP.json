@@ -116,7 +116,7 @@
       ],
       "hint": "def cumulative_mean(values: Iterable[float]) -> List[float]",
       "id": "T010",
-      "status": "todo",
+      "status": "done",
       "title": "Add cumulative mean",
       "type": "feat"
     },
