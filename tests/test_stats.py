@@ -175,3 +175,13 @@ def test_cumulative_sum():
 def test_cumulative_sum_empty():
     from pulsekit.stats import cumulative_sum
     assert cumulative_sum([]) == []
+
+
+def test_cumulative_mean():
+    from pulsekit.stats import cumulative_mean
+    assert cumulative_mean([2, 4, 3]) == [2.0, 3.0, 3.0]
+
+
+def test_cumulative_mean_empty():
+    from pulsekit.stats import cumulative_mean
+    assert cumulative_mean([]) == []
