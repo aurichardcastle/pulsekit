@@ -132,3 +132,18 @@ def variance(values: Iterable[float], sample: bool = True) -> float:
         raise ValueError("insufficient values for requested variance")
     center = sum(data) / len(data)
     return sum((value - center) ** 2 for value in data) / (len(data) - 1 if sample else len(data))
+
+
+def rolling_mean(values: Iterable[float], window: int) -> List[float]:
+    """Return the mean of each complete, consecutive window."""
+    items = _values(values)
+    if not isinstance(window, int) or isinstance(window, bool) or window <= 0:
+        raise ValueError("window must be a positive integer")
+    if window > len(items):
+        raise ValueError("window cannot exceed the number of values")
+    total = sum(items[:window])
+    result = [total / window]
+    for index in range(window, len(items)):
+        total += items[index] - items[index - window]
+        result.append(total / window)
+    return result
