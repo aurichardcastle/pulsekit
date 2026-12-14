@@ -128,7 +128,7 @@
       ],
       "hint": "def percentile_rank(values: Iterable[float], value: float) -> float",
       "id": "T011",
-      "status": "todo",
+      "status": "done",
       "title": "Add percentile rank",
       "type": "feat"
     },

@@ -188,3 +188,11 @@ def cumulative_mean(values: Iterable[float]) -> List[float]:
         total += value
         result.append(total / count)
     return result
+
+
+def percentile_rank(values: Iterable[float], value: float) -> float:
+    """Return the percentage of observations less than or equal to value."""
+    data = _values(values)
+    if not data:
+        raise ValueError("percentile rank requires at least one value")
+    return 100.0 * sum(item <= value for item in data) / len(data)
