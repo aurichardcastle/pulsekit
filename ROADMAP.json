@@ -1,858 +1,858 @@
 {
-  "version": 1,
   "tasks": [
     {
-      "id": "T001",
-      "type": "feat",
-      "title": "Add trimmed mean",
+      "attempts": 0,
       "files": [
         "src/pulsekit/stats.py",
         "tests/test_stats.py"
       ],
       "hint": "def trimmed_mean(values: Iterable[float], proportion: float) -> float",
+      "id": "T001",
       "status": "done",
-      "attempts": 0
+      "title": "Add trimmed mean",
+      "type": "feat"
     },
     {
-      "id": "T002",
-      "type": "feat",
-      "title": "Add weighted mean",
+      "attempts": 0,
       "files": [
         "src/pulsekit/stats.py",
         "tests/test_stats.py"
       ],
       "hint": "def weighted_mean(values: Iterable[float], weights: Iterable[float]) -> float",
+      "id": "T002",
       "status": "done",
-      "attempts": 0
+      "title": "Add weighted mean",
+      "type": "feat"
     },
     {
-      "id": "T003",
-      "type": "feat",
-      "title": "Add harmonic mean",
+      "attempts": 0,
       "files": [
         "src/pulsekit/stats.py",
         "tests/test_stats.py"
       ],
       "hint": "def harmonic_mean(values: Iterable[float]) -> float",
+      "id": "T003",
       "status": "done",
-      "attempts": 0
+      "title": "Add harmonic mean",
+      "type": "feat"
     },
     {
-      "id": "T004",
-      "type": "feat",
-      "title": "Add geometric mean",
+      "attempts": 0,
       "files": [
         "src/pulsekit/stats.py",
         "tests/test_stats.py"
       ],
       "hint": "def geometric_mean(values: Iterable[float]) -> float",
+      "id": "T004",
       "status": "done",
-      "attempts": 0
+      "title": "Add geometric mean",
+      "type": "feat"
     },
     {
-      "id": "T005",
-      "type": "feat",
-      "title": "Add variance",
+      "attempts": 0,
       "files": [
         "src/pulsekit/stats.py",
         "tests/test_stats.py"
       ],
       "hint": "def variance(values: Iterable[float], sample: bool = True) -> float",
+      "id": "T005",
       "status": "done",
-      "attempts": 0
+      "title": "Add variance",
+      "type": "feat"
     },
     {
-      "id": "T006",
-      "type": "feat",
-      "title": "Add rolling mean",
+      "attempts": 0,
       "files": [
         "src/pulsekit/stats.py",
         "tests/test_stats.py"
       ],
       "hint": "def rolling_mean(values: Iterable[float], window: int) -> List[float]",
+      "id": "T006",
       "status": "done",
-      "attempts": 0
+      "title": "Add rolling mean",
+      "type": "feat"
     },
     {
-      "id": "T007",
-      "type": "feat",
-      "title": "Add rolling median",
+      "attempts": 0,
       "files": [
         "src/pulsekit/stats.py",
         "tests/test_stats.py"
       ],
       "hint": "def rolling_median(values: Iterable[float], window: int) -> List[float]",
+      "id": "T007",
       "status": "done",
-      "attempts": 0
+      "title": "Add rolling median",
+      "type": "feat"
     },
     {
-      "id": "T008",
-      "type": "feat",
-      "title": "Add rolling stdev",
+      "attempts": 1,
       "files": [
         "src/pulsekit/stats.py",
         "tests/test_stats.py"
       ],
       "hint": "def rolling_stdev(values: Iterable[float], window: int) -> List[float]",
-      "status": "todo",
-      "attempts": 0
+      "id": "T008",
+      "status": "done",
+      "title": "Add rolling stdev",
+      "type": "feat"
     },
     {
-      "id": "T009",
-      "type": "feat",
-      "title": "Add cumulative sum",
+      "attempts": 1,
       "files": [
         "src/pulsekit/stats.py",
         "tests/test_stats.py"
       ],
       "hint": "def cumulative_sum(values: Iterable[float]) -> List[float]",
+      "id": "T009",
       "status": "todo",
-      "attempts": 0
+      "title": "Add cumulative sum",
+      "type": "feat"
     },
     {
-      "id": "T010",
-      "type": "feat",
-      "title": "Add cumulative mean",
+      "attempts": 1,
       "files": [
         "src/pulsekit/stats.py",
         "tests/test_stats.py"
       ],
       "hint": "def cumulative_mean(values: Iterable[float]) -> List[float]",
+      "id": "T010",
       "status": "todo",
-      "attempts": 0
+      "title": "Add cumulative mean",
+      "type": "feat"
     },
     {
-      "id": "T011",
-      "type": "feat",
-      "title": "Add percentile rank",
+      "attempts": 0,
       "files": [
         "src/pulsekit/stats.py",
         "tests/test_stats.py"
       ],
       "hint": "def percentile_rank(values: Iterable[float], value: float) -> float",
+      "id": "T011",
       "status": "todo",
-      "attempts": 0
+      "title": "Add percentile rank",
+      "type": "feat"
     },
     {
-      "id": "T012",
-      "type": "feat",
-      "title": "Add iqr",
+      "attempts": 0,
       "files": [
         "src/pulsekit/stats.py",
         "tests/test_stats.py"
       ],
       "hint": "def iqr(values: Iterable[float]) -> float",
+      "id": "T012",
       "status": "todo",
-      "attempts": 0
+      "title": "Add iqr",
+      "type": "feat"
     },
     {
-      "id": "T013",
-      "type": "feat",
-      "title": "Add median absolute deviation",
+      "attempts": 0,
       "files": [
         "src/pulsekit/stats.py",
         "tests/test_stats.py"
       ],
       "hint": "def median_absolute_deviation(values: Iterable[float]) -> float",
+      "id": "T013",
       "status": "todo",
-      "attempts": 0
+      "title": "Add median absolute deviation",
+      "type": "feat"
     },
     {
-      "id": "T014",
-      "type": "feat",
-      "title": "Add covariance",
+      "attempts": 0,
       "files": [
         "src/pulsekit/stats.py",
         "tests/test_stats.py"
       ],
       "hint": "def covariance(left: Iterable[float], right: Iterable[float]) -> float",
+      "id": "T014",
       "status": "todo",
-      "attempts": 0
+      "title": "Add covariance",
+      "type": "feat"
     },
     {
-      "id": "T015",
-      "type": "feat",
-      "title": "Add pearson correlation",
+      "attempts": 0,
       "files": [
         "src/pulsekit/stats.py",
         "tests/test_stats.py"
       ],
       "hint": "def pearson_correlation(left: Iterable[float], right: Iterable[float]) -> float",
+      "id": "T015",
       "status": "todo",
-      "attempts": 0
+      "title": "Add pearson correlation",
+      "type": "feat"
     },
     {
-      "id": "T016",
-      "type": "feat",
-      "title": "Add linear trend",
+      "attempts": 0,
       "files": [
         "src/pulsekit/stats.py",
         "tests/test_stats.py"
       ],
       "hint": "def linear_trend(values: Iterable[float]) -> Tuple[float, float]",
+      "id": "T016",
       "status": "todo",
-      "attempts": 0
+      "title": "Add linear trend",
+      "type": "feat"
     },
     {
-      "id": "T017",
-      "type": "feat",
-      "title": "Add compound growth rate",
+      "attempts": 0,
       "files": [
         "src/pulsekit/stats.py",
         "tests/test_stats.py"
       ],
       "hint": "def compound_growth_rate(start: float, end: float, periods: int) -> float",
+      "id": "T017",
       "status": "todo",
-      "attempts": 0
+      "title": "Add compound growth rate",
+      "type": "feat"
     },
     {
-      "id": "T018",
-      "type": "feat",
-      "title": "Add normalize",
+      "attempts": 0,
       "files": [
         "src/pulsekit/stats.py",
         "tests/test_stats.py"
       ],
       "hint": "def normalize(values: Iterable[float], low: float = 0.0, high: float = 1.0) -> List[float]",
+      "id": "T018",
       "status": "todo",
-      "attempts": 0
+      "title": "Add normalize",
+      "type": "feat"
     },
     {
-      "id": "T019",
-      "type": "feat",
-      "title": "Add full jitter",
+      "attempts": 0,
       "files": [
         "src/pulsekit/backoff.py",
         "tests/test_backoff.py"
       ],
       "hint": "def full_jitter(attempt: int, base: float = 1.0, maximum: float = 60.0, rng=None) -> float",
+      "id": "T019",
       "status": "todo",
-      "attempts": 0
+      "title": "Add full jitter",
+      "type": "feat"
     },
     {
-      "id": "T020",
-      "type": "feat",
-      "title": "Add parse retry after",
+      "attempts": 0,
       "files": [
         "src/pulsekit/backoff.py",
         "tests/test_backoff.py"
       ],
       "hint": "def parse_retry_after(headers: Mapping[str, str], now: Optional[float] = None) -> Optional[float]",
+      "id": "T020",
       "status": "todo",
-      "attempts": 0
+      "title": "Add parse retry after",
+      "type": "feat"
     },
     {
-      "id": "T021",
-      "type": "feat",
-      "title": "Add rate limit delay",
+      "attempts": 0,
       "files": [
         "src/pulsekit/backoff.py",
         "tests/test_backoff.py"
       ],
       "hint": "def rate_limit_delay(headers: Mapping[str, str], now: Optional[float] = None) -> Optional[float]",
+      "id": "T021",
       "status": "todo",
-      "attempts": 0
+      "title": "Add rate limit delay",
+      "type": "feat"
     },
     {
-      "id": "T022",
-      "type": "feat",
-      "title": "Add retry schedule",
+      "attempts": 0,
       "files": [
         "src/pulsekit/backoff.py",
         "tests/test_backoff.py"
       ],
       "hint": "def retry_schedule(attempts: int, base: float = 1.0, maximum: float = 60.0) -> List[float]",
+      "id": "T022",
       "status": "todo",
-      "attempts": 0
+      "title": "Add retry schedule",
+      "type": "feat"
     },
     {
-      "id": "T023",
-      "type": "feat",
-      "title": "Add is rate limited",
+      "attempts": 0,
       "files": [
         "src/pulsekit/backoff.py",
         "tests/test_backoff.py"
       ],
       "hint": "def is_rate_limited(headers: Mapping[str, str]) -> bool",
+      "id": "T023",
       "status": "todo",
-      "attempts": 0
+      "title": "Add is rate limited",
+      "type": "feat"
     },
     {
-      "id": "T024",
-      "type": "feat",
-      "title": "Add dedupe csv lines",
+      "attempts": 0,
       "files": [
         "src/pulsekit/dedupe.py",
         "tests/test_dedupe.py"
       ],
       "hint": "def dedupe_csv_lines(lines: Iterable[str], key: str) -> Iterator[str]",
+      "id": "T024",
       "status": "todo",
-      "attempts": 0
+      "title": "Add dedupe csv lines",
+      "type": "feat"
     },
     {
-      "id": "T025",
-      "type": "feat",
-      "title": "Add dedupe jsonl lines",
+      "attempts": 0,
       "files": [
         "src/pulsekit/dedupe.py",
         "tests/test_dedupe.py"
       ],
       "hint": "def dedupe_jsonl_lines(lines: Iterable[str], key: str) -> Iterator[str]",
+      "id": "T025",
       "status": "todo",
-      "attempts": 0
+      "title": "Add dedupe jsonl lines",
+      "type": "feat"
     },
     {
-      "id": "T026",
-      "type": "feat",
-      "title": "Add duplicate count",
+      "attempts": 0,
       "files": [
         "src/pulsekit/dedupe.py",
         "tests/test_dedupe.py"
       ],
       "hint": "def duplicate_count(rows: Iterable[Mapping[str, Any]], key: str) -> int",
+      "id": "T026",
       "status": "todo",
-      "attempts": 0
+      "title": "Add duplicate count",
+      "type": "feat"
     },
     {
-      "id": "T027",
-      "type": "feat",
-      "title": "Add content key",
+      "attempts": 0,
       "files": [
         "src/pulsekit/dedupe.py",
         "tests/test_dedupe.py"
       ],
       "hint": "def content_key(row: Mapping[str, Any], fields: Sequence[str]) -> str",
+      "id": "T027",
       "status": "todo",
-      "attempts": 0
+      "title": "Add content key",
+      "type": "feat"
     },
     {
-      "id": "T028",
-      "type": "feat",
-      "title": "Add worker id",
+      "attempts": 0,
       "files": [
         "src/pulsekit/snowflake.py",
         "tests/test_snowflake.py"
       ],
       "hint": "def worker_id(identifier: int) -> int",
+      "id": "T028",
       "status": "todo",
-      "attempts": 0
+      "title": "Add worker id",
+      "type": "feat"
     },
     {
-      "id": "T029",
-      "type": "feat",
-      "title": "Add sequence id",
+      "attempts": 0,
       "files": [
         "src/pulsekit/snowflake.py",
         "tests/test_snowflake.py"
       ],
       "hint": "def sequence_id(identifier: int) -> int",
+      "id": "T029",
       "status": "todo",
-      "attempts": 0
+      "title": "Add sequence id",
+      "type": "feat"
     },
     {
-      "id": "T030",
-      "type": "feat",
-      "title": "Add timestamp ms",
+      "attempts": 0,
       "files": [
         "src/pulsekit/snowflake.py",
         "tests/test_snowflake.py"
       ],
       "hint": "def timestamp_ms(identifier: int) -> int",
+      "id": "T030",
       "status": "todo",
-      "attempts": 0
+      "title": "Add timestamp ms",
+      "type": "feat"
     },
     {
-      "id": "T031",
-      "type": "feat",
-      "title": "Add format snowflake",
+      "attempts": 0,
       "files": [
         "src/pulsekit/snowflake.py",
         "tests/test_snowflake.py"
       ],
       "hint": "def format_snowflake(identifier: int, timespec: str = \"seconds\") -> str",
+      "id": "T031",
       "status": "todo",
-      "attempts": 0
+      "title": "Add format snowflake",
+      "type": "feat"
     },
     {
-      "id": "T032",
-      "type": "feat",
-      "title": "Add is snowflake",
+      "attempts": 0,
       "files": [
         "src/pulsekit/snowflake.py",
         "tests/test_snowflake.py"
       ],
       "hint": "def is_snowflake(identifier: int) -> bool",
+      "id": "T032",
       "status": "todo",
-      "attempts": 0
+      "title": "Add is snowflake",
+      "type": "feat"
     },
     {
-      "id": "T033",
-      "type": "feat",
-      "title": "Add encode snowflake",
+      "attempts": 0,
       "files": [
         "src/pulsekit/snowflake.py",
         "tests/test_snowflake.py"
       ],
       "hint": "def encode_snowflake(timestamp: datetime, worker: int = 0, sequence: int = 0) -> int",
+      "id": "T033",
       "status": "todo",
-      "attempts": 0
+      "title": "Add encode snowflake",
+      "type": "feat"
     },
     {
-      "id": "T034",
-      "type": "cli",
-      "title": "Add  stats payload",
+      "attempts": 0,
       "files": [
         "src/pulsekit/cli.py",
         "tests/test_cli.py"
       ],
       "hint": "def _stats_payload(values: List[float]) -> Dict[str, float]",
+      "id": "T034",
       "status": "todo",
-      "attempts": 0
+      "title": "Add  stats payload",
+      "type": "cli"
     },
     {
-      "id": "T035",
-      "type": "cli",
-      "title": "Add  run percentile",
+      "attempts": 0,
       "files": [
         "src/pulsekit/cli.py",
         "tests/test_cli.py"
       ],
       "hint": "def _run_percentile(values: List[float], quantile: float) -> int",
+      "id": "T035",
       "status": "todo",
-      "attempts": 0
+      "title": "Add  run percentile",
+      "type": "cli"
     },
     {
-      "id": "T036",
-      "type": "cli",
-      "title": "Add  run growth",
+      "attempts": 0,
       "files": [
         "src/pulsekit/cli.py",
         "tests/test_cli.py"
       ],
       "hint": "def _run_growth(previous: float, current: float) -> int",
+      "id": "T036",
       "status": "todo",
-      "attempts": 0
+      "title": "Add  run growth",
+      "type": "cli"
     },
     {
-      "id": "T037",
-      "type": "cli",
-      "title": "Add  run backoff",
+      "attempts": 0,
       "files": [
         "src/pulsekit/cli.py",
         "tests/test_cli.py"
       ],
       "hint": "def _run_backoff(attempt: int, base: float, maximum: float) -> int",
+      "id": "T037",
       "status": "todo",
-      "attempts": 0
+      "title": "Add  run backoff",
+      "type": "cli"
     },
     {
-      "id": "T038",
-      "type": "cli",
-      "title": "Add  read input",
+      "attempts": 0,
       "files": [
         "src/pulsekit/cli.py",
         "tests/test_cli.py"
       ],
       "hint": "def _read_input(path: Optional[str]) -> str",
+      "id": "T038",
       "status": "todo",
-      "attempts": 0
+      "title": "Add  read input",
+      "type": "cli"
     },
     {
-      "id": "T039",
-      "type": "cli",
-      "title": "Add  run dedupe",
+      "attempts": 0,
       "files": [
         "src/pulsekit/cli.py",
         "tests/test_cli.py"
       ],
       "hint": "def _run_dedupe(format_name: str, key: str, text: str) -> int",
+      "id": "T039",
       "status": "todo",
-      "attempts": 0
+      "title": "Add  run dedupe",
+      "type": "cli"
     },
     {
-      "id": "T040",
-      "type": "test",
-      "title": "Cover fractional median",
+      "attempts": 0,
       "files": [
         "tests/test_stats.py"
       ],
       "hint": "def test_median_fractional_values() -> None",
+      "id": "T040",
       "status": "todo",
-      "attempts": 0
+      "title": "Cover fractional median",
+      "type": "test"
     },
     {
-      "id": "T041",
-      "type": "test",
-      "title": "Cover percentile singleton",
+      "attempts": 0,
       "files": [
         "tests/test_stats.py"
       ],
       "hint": "def test_percentile_single_value() -> None",
+      "id": "T041",
       "status": "todo",
-      "attempts": 0
+      "title": "Cover percentile singleton",
+      "type": "test"
     },
     {
-      "id": "T042",
-      "type": "test",
-      "title": "Cover percentile boundary values",
+      "attempts": 0,
       "files": [
         "tests/test_stats.py"
       ],
       "hint": "def test_percentile_boundary_values() -> None",
+      "id": "T042",
       "status": "todo",
-      "attempts": 0
+      "title": "Cover percentile boundary values",
+      "type": "test"
     },
     {
-      "id": "T043",
-      "type": "test",
-      "title": "Cover negative growth baseline",
+      "attempts": 0,
       "files": [
         "tests/test_stats.py"
       ],
       "hint": "def test_growth_negative_baseline() -> None",
+      "id": "T043",
       "status": "todo",
-      "attempts": 0
+      "title": "Cover negative growth baseline",
+      "type": "test"
     },
     {
-      "id": "T044",
-      "type": "test",
-      "title": "Cover constant sample z score",
+      "attempts": 0,
       "files": [
         "tests/test_stats.py"
       ],
       "hint": "def test_z_score_constant_sample() -> None",
+      "id": "T044",
       "status": "todo",
-      "attempts": 0
+      "title": "Cover constant sample z score",
+      "type": "test"
     },
     {
-      "id": "T045",
-      "type": "test",
-      "title": "Cover malformed reset header",
+      "attempts": 0,
       "files": [
         "tests/test_backoff.py"
       ],
       "hint": "def test_parse_rate_limit_malformed_reset() -> None",
+      "id": "T045",
       "status": "todo",
-      "attempts": 0
+      "title": "Cover malformed reset header",
+      "type": "test"
     },
     {
-      "id": "T046",
-      "type": "test",
-      "title": "Cover seeded jitter bounds",
+      "attempts": 0,
       "files": [
         "tests/test_backoff.py"
       ],
       "hint": "def test_backoff_seeded_jitter_bounds() -> None",
+      "id": "T046",
       "status": "todo",
-      "attempts": 0
+      "title": "Cover seeded jitter bounds",
+      "type": "test"
     },
     {
-      "id": "T047",
-      "type": "test",
-      "title": "Cover CSV quoted comma",
+      "attempts": 0,
       "files": [
         "tests/test_dedupe.py"
       ],
       "hint": "def test_csv_quoted_comma_field() -> None",
+      "id": "T047",
       "status": "todo",
-      "attempts": 0
+      "title": "Cover CSV quoted comma",
+      "type": "test"
     },
     {
-      "id": "T048",
-      "type": "test",
-      "title": "Cover CSV embedded newline",
+      "attempts": 0,
       "files": [
         "tests/test_dedupe.py"
       ],
       "hint": "def test_csv_embedded_newline() -> None",
+      "id": "T048",
       "status": "todo",
-      "attempts": 0
+      "title": "Cover CSV embedded newline",
+      "type": "test"
     },
     {
-      "id": "T049",
-      "type": "test",
-      "title": "Cover JSONL null keys",
+      "attempts": 0,
       "files": [
         "tests/test_dedupe.py"
       ],
       "hint": "def test_jsonl_null_key_values() -> None",
+      "id": "T049",
       "status": "todo",
-      "attempts": 0
+      "title": "Cover JSONL null keys",
+      "type": "test"
     },
     {
-      "id": "T050",
-      "type": "test",
-      "title": "Cover immutable input rows",
+      "attempts": 0,
       "files": [
         "tests/test_dedupe.py"
       ],
       "hint": "def test_rows_do_not_mutate_inputs() -> None",
+      "id": "T050",
       "status": "todo",
-      "attempts": 0
+      "title": "Cover immutable input rows",
+      "type": "test"
     },
     {
-      "id": "T051",
-      "type": "test",
-      "title": "Cover UTC decode timezone",
+      "attempts": 0,
       "files": [
         "tests/test_snowflake.py"
       ],
       "hint": "def test_decode_returns_utc_timezone() -> None",
+      "id": "T051",
       "status": "todo",
-      "attempts": 0
+      "title": "Cover UTC decode timezone",
+      "type": "test"
     },
     {
-      "id": "T052",
-      "type": "test",
-      "title": "Cover timestamp before epoch",
+      "attempts": 0,
       "files": [
         "tests/test_snowflake.py"
       ],
       "hint": "def test_encode_before_epoch() -> None",
+      "id": "T052",
       "status": "todo",
-      "attempts": 0
+      "title": "Cover timestamp before epoch",
+      "type": "test"
     },
     {
-      "id": "T053",
-      "type": "test",
-      "title": "Cover required CLI command",
+      "attempts": 0,
       "files": [
         "tests/test_cli.py"
       ],
       "hint": "def test_parser_requires_command() -> None",
+      "id": "T053",
       "status": "todo",
-      "attempts": 0
+      "title": "Cover required CLI command",
+      "type": "test"
     },
     {
-      "id": "T054",
-      "type": "test",
-      "title": "Cover decimal stats CLI values",
+      "attempts": 0,
       "files": [
         "tests/test_cli.py"
       ],
       "hint": "def test_stats_cli_decimal_values() -> None",
+      "id": "T054",
       "status": "todo",
-      "attempts": 0
+      "title": "Cover decimal stats CLI values",
+      "type": "test"
     },
     {
-      "id": "T055",
-      "type": "docs",
-      "title": "Document rate limit parsing",
+      "attempts": 0,
       "files": [
         "README.md"
       ],
       "hint": "def parse_rate_limit(headers: Mapping[str, str]) -> Tuple[Optional[int], Optional[int]]",
+      "id": "T055",
       "status": "todo",
-      "attempts": 0
+      "title": "Document rate limit parsing",
+      "type": "docs"
     },
     {
-      "id": "T056",
-      "type": "docs",
-      "title": "Add JSONL usage example",
+      "attempts": 0,
       "files": [
         "README.md"
       ],
       "hint": "def dedupe_jsonl(text: str, key: str) -> str",
+      "id": "T056",
       "status": "todo",
-      "attempts": 0
+      "title": "Add JSONL usage example",
+      "type": "docs"
     },
     {
-      "id": "T057",
-      "type": "docs",
-      "title": "Explain UTC snowflake output",
+      "attempts": 0,
       "files": [
         "README.md"
       ],
       "hint": "def decode_snowflake(identifier: int) -> datetime",
+      "id": "T057",
       "status": "todo",
-      "attempts": 0
+      "title": "Explain UTC snowflake output",
+      "type": "docs"
     },
     {
-      "id": "T058",
-      "type": "docs",
-      "title": "Add troubleshooting notes",
+      "attempts": 0,
       "files": [
         "CONTRIBUTING.md"
       ],
       "hint": "def main(argv=None) -> int",
+      "id": "T058",
       "status": "todo",
-      "attempts": 0
+      "title": "Add troubleshooting notes",
+      "type": "docs"
     },
     {
-      "id": "T059",
-      "type": "types",
-      "title": "Add package typing marker",
+      "attempts": 0,
       "files": [
         "src/pulsekit/py.typed"
       ],
       "hint": "def typed_package_marker() -> None",
+      "id": "T059",
       "status": "todo",
-      "attempts": 0
+      "title": "Add package typing marker",
+      "type": "types"
     },
     {
-      "id": "T060",
-      "type": "bench",
-      "title": "Benchmark median calculation",
+      "attempts": 0,
       "files": [
         "bench/bench_stats.py"
       ],
       "hint": "def benchmark_median(size: int = 10000, repeats: int = 5) -> float",
+      "id": "T060",
       "status": "todo",
-      "attempts": 0
+      "title": "Benchmark median calculation",
+      "type": "bench"
     },
     {
-      "id": "T061",
-      "type": "bench",
-      "title": "Benchmark JSONL deduplication",
+      "attempts": 0,
       "files": [
         "bench/bench_dedupe.py"
       ],
       "hint": "def benchmark_jsonl(rows: int = 10000, repeats: int = 3) -> float",
+      "id": "T061",
       "status": "todo",
-      "attempts": 0
+      "title": "Benchmark JSONL deduplication",
+      "type": "bench"
     },
     {
-      "id": "T062",
-      "type": "bench",
-      "title": "Benchmark snowflake decoding",
+      "attempts": 0,
       "files": [
         "bench/bench_snowflake.py"
       ],
       "hint": "def benchmark_decode(count: int = 100000) -> float",
+      "id": "T062",
       "status": "todo",
-      "attempts": 0
+      "title": "Benchmark snowflake decoding",
+      "type": "bench"
     },
     {
-      "id": "T063",
-      "type": "fix",
-      "title": "Reject non-finite EWMA alpha",
+      "attempts": 0,
       "files": [
         "src/pulsekit/stats.py"
       ],
       "hint": "def ewma(values: Iterable[float], alpha: float) -> float",
+      "id": "T063",
       "status": "todo",
-      "attempts": 0
+      "title": "Reject non-finite EWMA alpha",
+      "type": "fix"
     },
     {
-      "id": "T064",
-      "type": "fix",
-      "title": "Preserve snowflake millisecond precision",
+      "attempts": 0,
       "files": [
         "src/pulsekit/snowflake.py"
       ],
       "hint": "def encode_timestamp(timestamp: datetime) -> int",
+      "id": "T064",
       "status": "todo",
-      "attempts": 0
+      "title": "Preserve snowflake millisecond precision",
+      "type": "fix"
     },
     {
-      "id": "T065",
-      "type": "test",
-      "title": "Cover non-finite growth inputs",
+      "attempts": 0,
       "files": [
         "tests/test_stats.py"
       ],
       "hint": "def test_growth_non_finite_inputs() -> None",
+      "id": "T065",
       "status": "todo",
-      "attempts": 0
+      "title": "Cover non-finite growth inputs",
+      "type": "test"
     },
     {
-      "id": "T066",
-      "type": "test",
-      "title": "Cover empty JSONL input",
+      "attempts": 0,
       "files": [
         "tests/test_dedupe.py"
       ],
       "hint": "def test_jsonl_empty_input() -> None",
+      "id": "T066",
       "status": "todo",
-      "attempts": 0
+      "title": "Cover empty JSONL input",
+      "type": "test"
     },
     {
-      "id": "T067",
-      "type": "test",
-      "title": "Cover CSV carriage return rows",
+      "attempts": 0,
       "files": [
         "tests/test_dedupe.py"
       ],
       "hint": "def test_csv_carriage_return_rows() -> None",
+      "id": "T067",
       "status": "todo",
-      "attempts": 0
+      "title": "Cover CSV carriage return rows",
+      "type": "test"
     },
     {
-      "id": "T068",
-      "type": "test",
-      "title": "Cover very large snowflake IDs",
+      "attempts": 0,
       "files": [
         "tests/test_snowflake.py"
       ],
       "hint": "def test_decode_very_large_identifier() -> None",
+      "id": "T068",
       "status": "todo",
-      "attempts": 0
+      "title": "Cover very large snowflake IDs",
+      "type": "test"
     },
     {
-      "id": "T069",
-      "type": "test",
-      "title": "Cover CLI stdin read failure",
+      "attempts": 0,
       "files": [
         "tests/test_cli.py"
       ],
       "hint": "def test_dedupe_cli_stdin_error() -> None",
+      "id": "T069",
       "status": "todo",
-      "attempts": 0
+      "title": "Cover CLI stdin read failure",
+      "type": "test"
     },
     {
-      "id": "T070",
-      "type": "feat",
-      "title": "Add interquartile fences",
+      "attempts": 0,
       "files": [
         "src/pulsekit/stats.py"
       ],
       "hint": "def outlier_fences(values: Iterable[float], factor: float = 1.5) -> Tuple[float, float]",
+      "id": "T070",
       "status": "todo",
-      "attempts": 0
+      "title": "Add interquartile fences",
+      "type": "feat"
     },
     {
-      "id": "T071",
-      "type": "feat",
-      "title": "Add bucketed count helper",
+      "attempts": 0,
       "files": [
         "src/pulsekit/stats.py"
       ],
       "hint": "def histogram(values: Iterable[float], bins: int) -> List[int]",
+      "id": "T071",
       "status": "todo",
-      "attempts": 0
+      "title": "Add bucketed count helper",
+      "type": "feat"
     },
     {
-      "id": "T072",
-      "type": "feat",
-      "title": "Add rate limit header formatter",
+      "attempts": 0,
       "files": [
         "src/pulsekit/backoff.py"
       ],
       "hint": "def format_rate_limit(remaining: Optional[int], reset: Optional[int]) -> Dict[str, str]",
+      "id": "T072",
       "status": "todo",
-      "attempts": 0
+      "title": "Add rate limit header formatter",
+      "type": "feat"
     },
     {
-      "id": "T073",
-      "type": "docs",
-      "title": "Add stability policy",
+      "attempts": 0,
       "files": [
         "CONTRIBUTING.md"
       ],
       "hint": "def compatibility_policy() -> str",
+      "id": "T073",
       "status": "todo",
-      "attempts": 0
+      "title": "Add stability policy",
+      "type": "docs"
     },
     {
-      "id": "T074",
-      "type": "bench",
-      "title": "Benchmark EWMA sequence",
+      "attempts": 0,
       "files": [
         "bench/bench_stats.py"
       ],
       "hint": "def benchmark_ewma(size: int = 100000) -> float",
+      "id": "T074",
       "status": "todo",
-      "attempts": 0
+      "title": "Benchmark EWMA sequence",
+      "type": "bench"
     }
-  ]
+  ],
+  "version": 1
 }
