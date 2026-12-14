@@ -181,7 +181,7 @@
       "type": "feat"
     },
     {
-      "attempts": 0,
+      "attempts": 1,
       "files": [
         "src/pulsekit/stats.py",
         "tests/test_stats.py"
@@ -200,7 +200,7 @@
       ],
       "hint": "def compound_growth_rate(start: float, end: float, periods: int) -> float",
       "id": "T017",
-      "status": "todo",
+      "status": "done",
       "title": "Add compound growth rate",
       "type": "feat"
     },

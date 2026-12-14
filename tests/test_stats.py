@@ -244,3 +244,18 @@ def test_pearson_correlation_invalid_inputs():
         pearson_correlation([1, 2], [1])
     with pytest.raises(ValueError):
         pearson_correlation([1, 1], [2, 3])
+
+
+def test_compound_growth_rate():
+    from pulsekit.stats import compound_growth_rate
+
+    assert compound_growth_rate(100, 121, 2) == 0.10000000000000009
+
+
+def test_compound_growth_rate_invalid_inputs():
+    import pytest
+    from pulsekit.stats import compound_growth_rate
+
+    for args in ((0, 10, 2), (10, 0, 2), (10, 20, 0)):
+        with pytest.raises(ValueError):
+            compound_growth_rate(*args)

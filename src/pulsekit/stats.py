@@ -224,3 +224,10 @@ def pearson_correlation(left: Iterable[float], right: Iterable[float]) -> float:
     if sx == 0 or sy == 0:
         raise ValueError("correlation is undefined for zero-variance inputs")
     return covariance(x, y) / (sx * sy)
+
+
+def compound_growth_rate(start: float, end: float, periods: int) -> float:
+    """Return the compound per-period growth rate."""
+    if start <= 0 or end <= 0 or periods <= 0:
+        raise ValueError("start, end, and periods must be positive")
+    return (end / start) ** (1 / periods) - 1
