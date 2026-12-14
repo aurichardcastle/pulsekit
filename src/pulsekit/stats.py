@@ -85,3 +85,16 @@ def trimmed_mean(values: Iterable[float], proportion: float) -> float:
     count = int(len(data) * proportion)
     retained = data[count:len(data) - count] if count else data
     return sum(retained) / len(retained)
+
+
+def weighted_mean(values: Iterable[float], weights: Iterable[float]) -> float:
+    """Return the arithmetic mean weighted by corresponding weights."""
+    data, factors = _values(values), _values(weights)
+    if not data:
+        raise ValueError("weighted_mean requires at least one value")
+    if len(data) != len(factors):
+        raise ValueError("values and weights must have equal lengths")
+    total = sum(factors)
+    if total == 0:
+        raise ValueError("weights must have a nonzero sum")
+    return sum(value * weight for value, weight in zip(data, factors)) / total
