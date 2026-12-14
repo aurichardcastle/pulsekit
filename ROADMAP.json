@@ -181,14 +181,14 @@
       "type": "feat"
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "files": [
         "src/pulsekit/stats.py",
         "tests/test_stats.py"
       ],
       "hint": "def linear_trend(values: Iterable[float]) -> Tuple[float, float]",
       "id": "T016",
-      "status": "todo",
+      "status": "blocked",
       "title": "Add linear trend",
       "type": "feat"
     },
