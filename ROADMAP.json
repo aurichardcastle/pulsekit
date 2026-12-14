@@ -181,14 +181,14 @@
       "type": "feat"
     },
     {
-      "attempts": 1,
+      "attempts": 2,
       "files": [
         "src/pulsekit/stats.py",
         "tests/test_stats.py"
       ],
       "hint": "def linear_trend(values: Iterable[float]) -> Tuple[float, float]",
       "id": "T016",
-      "status": "todo",
+      "status": "blocked",
       "title": "Add linear trend",
       "type": "feat"
     },
@@ -205,7 +205,7 @@
       "type": "feat"
     },
     {
-      "attempts": 0,
+      "attempts": 1,
       "files": [
         "src/pulsekit/stats.py",
         "tests/test_stats.py"
@@ -224,7 +224,7 @@
       ],
       "hint": "def full_jitter(attempt: int, base: float = 1.0, maximum: float = 60.0, rng=None) -> float",
       "id": "T019",
-      "status": "todo",
+      "status": "done",
       "title": "Add full jitter",
       "type": "feat"
     },
