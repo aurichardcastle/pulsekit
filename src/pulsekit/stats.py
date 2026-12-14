@@ -147,3 +147,16 @@ def rolling_mean(values: Iterable[float], window: int) -> List[float]:
         total += items[index] - items[index - window]
         result.append(total / window)
     return result
+
+
+def rolling_median(values: Iterable[float], window: int) -> List[float]:
+    """Return the median of each complete, consecutive window."""
+    items = _values(values)
+    if not isinstance(window, int) or isinstance(window, bool) or window <= 0:
+        raise ValueError("window must be a positive integer")
+    if window > len(items):
+        raise ValueError("window cannot exceed the number of values")
+    result = []
+    for start in range(len(items) - window + 1):
+        result.append(median(items[start:start + window]))
+    return result

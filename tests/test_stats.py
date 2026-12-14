@@ -140,3 +140,17 @@ def test_rolling_mean_invalid_window():
         rolling_mean([1, 2], 0)
     with pytest.raises(ValueError):
         rolling_mean([1], 2)
+
+
+from pulsekit.stats import rolling_median
+
+
+def test_rolling_median():
+    assert rolling_median([4, 1, 3, 2], 3) == [3, 2]
+    assert rolling_median([1, 4, 2], 2) == [2.5, 3]
+
+
+def test_rolling_median_invalid_window():
+    import pytest
+    with pytest.raises(ValueError):
+        rolling_median([1, 2], 0)
