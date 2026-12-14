@@ -104,7 +104,7 @@
       ],
       "hint": "def cumulative_sum(values: Iterable[float]) -> List[float]",
       "id": "T009",
-      "status": "todo",
+      "status": "done",
       "title": "Add cumulative sum",
       "type": "feat"
     },

@@ -165,3 +165,13 @@ def test_rolling_stdev_invalid_window():
     from pulsekit.stats import rolling_stdev
     with pytest.raises(ValueError):
         rolling_stdev([1, 2], 0)
+
+
+def test_cumulative_sum():
+    from pulsekit.stats import cumulative_sum
+    assert cumulative_sum([1, -2, 4]) == [1.0, -1.0, 3.0]
+
+
+def test_cumulative_sum_empty():
+    from pulsekit.stats import cumulative_sum
+    assert cumulative_sum([]) == []
