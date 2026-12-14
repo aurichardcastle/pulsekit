@@ -231,3 +231,12 @@ def compound_growth_rate(start: float, end: float, periods: int) -> float:
     if start <= 0 or end <= 0 or periods <= 0:
         raise ValueError("start, end, and periods must be positive")
     return (end / start) ** (1 / periods) - 1
+
+
+def median_absolute_deviation(values: Iterable[float]) -> float:
+    """Return the median absolute deviation from the median."""
+    data = _values(values)
+    if not data:
+        raise ValueError("values must not be empty")
+    center = median(data)
+    return median([abs(value - center) for value in data])
