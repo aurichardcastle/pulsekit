@@ -152,7 +152,7 @@
       ],
       "hint": "def median_absolute_deviation(values: Iterable[float]) -> float",
       "id": "T013",
-      "status": "todo",
+      "status": "done",
       "title": "Add median absolute deviation",
       "type": "feat"
     },
