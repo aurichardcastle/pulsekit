@@ -160,3 +160,11 @@ def rolling_median(values: Iterable[float], window: int) -> List[float]:
     for start in range(len(items) - window + 1):
         result.append(median(items[start:start + window]))
     return result
+
+
+def rolling_stdev(values: Iterable[float], window: int) -> List[float]:
+    """Return sample standard deviations for each complete rolling window."""
+    data = _values(values)
+    if window <= 0 or window > len(data):
+        raise ValueError("window must be positive and no larger than the number of values")
+    return [stdev(data[i:i + window]) for i in range(len(data) - window + 1)]
