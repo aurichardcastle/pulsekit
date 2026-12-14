@@ -109,7 +109,7 @@
       "type": "feat"
     },
     {
-      "attempts": 0,
+      "attempts": 1,
       "files": [
         "src/pulsekit/stats.py",
         "tests/test_stats.py"
