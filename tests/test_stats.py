@@ -259,3 +259,20 @@ def test_compound_growth_rate_invalid_inputs():
     for args in ((0, 10, 2), (10, 0, 2), (10, 20, 0)):
         with pytest.raises(ValueError):
             compound_growth_rate(*args)
+
+
+from pulsekit.stats import median_absolute_deviation
+
+
+def test_median_absolute_deviation():
+    assert median_absolute_deviation([1, 1, 2, 2, 4, 6, 9]) == 1
+
+
+def test_median_absolute_deviation_even():
+    assert median_absolute_deviation([1, 2, 3, 4]) == 1
+
+
+def test_median_absolute_deviation_empty():
+    import pytest
+    with pytest.raises(ValueError):
+        median_absolute_deviation([])
