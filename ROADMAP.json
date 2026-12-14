@@ -200,7 +200,7 @@
       ],
       "hint": "def compound_growth_rate(start: float, end: float, periods: int) -> float",
       "id": "T017",
-      "status": "todo",
+      "status": "done",
       "title": "Add compound growth rate",
       "type": "feat"
     },
